@@ -1,1 +1,3 @@
-Welcome to the Island-development.github.io(MSR-Hakoniwa) wiki!
+# MSR式箱庭諸島 wikiへようこそ！
+
+閲覧される皆さんへ: 箱庭ペディアに記載されている内容には、未確認の情報や誤りがある可能性があることを考慮してください。
